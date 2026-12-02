@@ -15,15 +15,19 @@ public class Day02Test extends DayTest {
 
     private static Stream<Arguments> provideTestDataForPart1() {
         return Stream.of(
-                Arguments.of(List.of("inputLines"), "part1result", null)
-
+                Arguments.of(List.of("obbvb"), 16, null),
+                Arguments.of(List.of("roygbv"), 11, null),
+                Arguments.of(List.of("vbgyor"), 30, null),
+                Arguments.of(List.of("vvvvvv"), 35, null)
         );
     }
 
     private static Stream<Arguments> provideTestDataForPart2() {
         return Stream.of(
-                Arguments.of(List.of("inputLines"), 2, null)
-
+                Arguments.of(List.of("rybryb"), 32, null),
+                Arguments.of(List.of("vrvbvg"), 33, null),
+                Arguments.of(List.of("groovyyoyo"), 55, null),
+                Arguments.of(List.of("roygbvroygbvroygbv"), 103, null)
         );
     }
 
