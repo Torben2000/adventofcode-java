@@ -15,15 +15,27 @@ public class Day07Test extends DayTest {
 
     private static Stream<Arguments> provideTestDataForPart1() {
         return Stream.of(
-                Arguments.of(List.of("inputLines"), "part1result", null)
-
+                Arguments.of(List.of("A is at 10606,13707",
+                        "B is +17,-161 from A",
+                        "C is -91,+60 from D",
+                        "E is at 10379,13888",
+                        "G is +0,-0 from H",
+                        "SHOVEL is between F and C",
+                        "F is at 9960,13817",
+                        "D is between E and B"), "10185,13797", null)
         );
     }
 
     private static Stream<Arguments> provideTestDataForPart2() {
         return Stream.of(
-                Arguments.of(List.of("inputLines"), 2, null)
-
+                Arguments.of(List.of("A is at 10606,13707",
+                        "B is +17,-161 from A",
+                        "C is -91,+60 from D",
+                        "E is at 10379,13888",
+                        "G is +0,-0 from H",
+                        "X is between F and C",
+                        "F is at 9960,13817",
+                        "D is between E and B"), "10185,13797", null)
         );
     }
 
